@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MelodyStreams</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- blurred background layer -->
+  <div id="background"></div>
+
+  <header>
+    <h1>🎶 MelodyStreams</h1>
+    <input id="search" placeholder="Search songs..." />
+  </header>
+
+  <main>
+    <div id="playlist" class="playlist"></div>
+
+    <div class="player-wrap">
+      <div id="nowPlaying">Select a song to play</div>
+      <audio id="player" controls></audio>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
